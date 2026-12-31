@@ -1,0 +1,6 @@
+{
+  "name": "EduCore School ERP",
+  "description": "Centralized school management ERP with Admin, Staff/Teacher, and Parent portals for students, attendance, examinations, A4 result cards, Excel import/export, and digital diaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
